@@ -1,0 +1,37 @@
+# Python environments
+.venv/
+.venv-*/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Node
+node_modules/
+frontend/node_modules/
+frontend/dist/
+
+# AI models
+models/
+*.pt
+*.pth
+*.onnx
+*.engine
+
+# Calibration and generated files
+calibration_images/
+results/
+
+# Logs and profiling
+*.log
+*.json.tmp
+onnxruntime_profile_*.json
+
+# Secrets
+.env
+.env.*
+
+# Local editor settings
+.vscode/
