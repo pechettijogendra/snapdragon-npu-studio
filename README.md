@@ -100,7 +100,7 @@ Model files may need to be downloaded separately.
 
 Add screenshots of the actual running application in:
 
-main/screenshots/
+'docs/Screenshot 2026-12-25 194103.png'
 
 ## 🎯 Project Objective
 
